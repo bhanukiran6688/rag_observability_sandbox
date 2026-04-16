@@ -1,0 +1,32 @@
+[
+  {
+    "chunk_id": "missing_refund_exceptions_001",
+    "doc_id": "missing_refund_exceptions",
+    "title": "Refund Policy Summary",
+    "section": "Eligibility Summary",
+    "domain": "billing",
+    "version": "v1-summary",
+    "last_updated": "2026-02-01",
+    "source_file": "missing_refund_exceptions.json",
+    "tags": [
+      "refund",
+      "summary"
+    ],
+    "content": "Premium users may request a refund within 30 days of purchase."
+  },
+  {
+    "chunk_id": "missing_refund_exceptions_002",
+    "doc_id": "missing_refund_exceptions",
+    "title": "Refund Policy Summary",
+    "section": "Processing Summary",
+    "domain": "billing",
+    "version": "v1-summary",
+    "last_updated": "2026-02-01",
+    "source_file": "missing_refund_exceptions.json",
+    "tags": [
+      "refund",
+      "summary"
+    ],
+    "content": "Refund processing usually completes within several business days."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "support_guidelines_001",
+    "doc_id": "support_guidelines",
+    "title": "Support Guidelines",
+    "section": "Response Times",
+    "domain": "support",
+    "version": "v3",
+    "last_updated": "2026-02-14",
+    "source_file": "support_guidelines.json",
+    "tags": [
+      "support",
+      "sla"
+    ],
+    "content": "Standard support tickets are answered within 24 business hours. Premium support tickets are prioritized with a target first response time of 4 business hours."
+  },
+  {
+    "chunk_id": "support_guidelines_002",
+    "doc_id": "support_guidelines",
+    "title": "Support Guidelines",
+    "section": "Escalation",
+    "domain": "support",
+    "version": "v3",
+    "last_updated": "2026-02-14",
+    "source_file": "support_guidelines.json",
+    "tags": [
+      "support",
+      "escalation"
+    ],
+    "content": "Tickets related to billing disputes, data loss, or production outages are automatically escalated to specialist queues after initial triage."
+  },
+  {
+    "chunk_id": "support_guidelines_003",
+    "doc_id": "support_guidelines",
+    "title": "Support Guidelines",
+    "section": "Channels",
+    "domain": "support",
+    "version": "v3",
+    "last_updated": "2026-02-14",
+    "source_file": "support_guidelines.json",
+    "tags": [
+      "support",
+      "channels"
+    ],
+    "content": "Support is available through email and the in-app help center. Live chat is available only for premium support customers during business hours."
+  },
+  {
+    "chunk_id": "support_guidelines_004",
+    "doc_id": "support_guidelines",
+    "title": "Support Guidelines",
+    "section": "Attachments",
+    "domain": "support",
+    "version": "v3",
+    "last_updated": "2026-02-14",
+    "source_file": "support_guidelines.json",
+    "tags": [
+      "support",
+      "security"
+    ],
+    "content": "Users should avoid uploading secrets such as API keys or production credentials in support attachments. Sensitive values should be redacted before submission."
+  }
+]

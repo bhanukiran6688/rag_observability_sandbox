@@ -1,0 +1,47 @@
+[
+  {
+    "chunk_id": "subscription_rules_001",
+    "doc_id": "subscription_rules",
+    "title": "Subscription Rules",
+    "section": "Plan Types",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2026-01-03",
+    "source_file": "subscription_rules.json",
+    "tags": [
+      "plans",
+      "billing"
+    ],
+    "content": "There are three primary subscription families: personal, team, and enterprise. Personal and team plans follow the standard billing and refund framework unless a specific exception is documented elsewhere."
+  },
+  {
+    "chunk_id": "subscription_rules_002",
+    "doc_id": "subscription_rules",
+    "title": "Subscription Rules",
+    "section": "Plan Changes",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2026-01-03",
+    "source_file": "subscription_rules.json",
+    "tags": [
+      "plans",
+      "enterprise"
+    ],
+    "content": "When a team plan is upgraded to enterprise, enterprise contract terms supersede self-serve billing defaults beginning on the contract effective date."
+  },
+  {
+    "chunk_id": "subscription_rules_003",
+    "doc_id": "subscription_rules",
+    "title": "Subscription Rules",
+    "section": "Support Entitlements",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2026-01-03",
+    "source_file": "subscription_rules.json",
+    "tags": [
+      "support",
+      "enterprise"
+    ],
+    "content": "Premium support is included for enterprise plans and can be purchased as an add-on for team plans."
+  }
+]

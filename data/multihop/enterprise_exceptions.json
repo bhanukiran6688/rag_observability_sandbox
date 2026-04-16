@@ -1,0 +1,47 @@
+[
+  {
+    "chunk_id": "enterprise_exceptions_001",
+    "doc_id": "enterprise_exceptions",
+    "title": "Enterprise Exceptions",
+    "section": "Refund Exception",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2026-01-11",
+    "source_file": "enterprise_exceptions.json",
+    "tags": [
+      "enterprise",
+      "refund"
+    ],
+    "content": "Enterprise annual contracts are governed by signed order forms and are not covered by the standard 30-day self-serve refund rule."
+  },
+  {
+    "chunk_id": "enterprise_exceptions_002",
+    "doc_id": "enterprise_exceptions",
+    "title": "Enterprise Exceptions",
+    "section": "Deletion Exception",
+    "domain": "account",
+    "version": "v1",
+    "last_updated": "2026-01-11",
+    "source_file": "enterprise_exceptions.json",
+    "tags": [
+      "enterprise",
+      "deletion"
+    ],
+    "content": "Enterprise workspace deletion requires approval from an organization administrator and may be delayed if legal hold or retention policies are active."
+  },
+  {
+    "chunk_id": "enterprise_exceptions_003",
+    "doc_id": "enterprise_exceptions",
+    "title": "Enterprise Exceptions",
+    "section": "Support Exception",
+    "domain": "support",
+    "version": "v1",
+    "last_updated": "2026-01-11",
+    "source_file": "enterprise_exceptions.json",
+    "tags": [
+      "enterprise",
+      "support"
+    ],
+    "content": "Enterprise plans receive premium support routing with a target first response time aligned to the premium SLA."
+  }
+]

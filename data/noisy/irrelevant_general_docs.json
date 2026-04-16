@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "irrelevant_general_docs_001",
+    "doc_id": "irrelevant_general_docs",
+    "title": "Company Story",
+    "section": "About Us",
+    "domain": "marketing",
+    "version": "v1",
+    "last_updated": "2025-01-12",
+    "source_file": "irrelevant_general_docs.json",
+    "tags": [
+      "marketing",
+      "about"
+    ],
+    "content": "Our company began as a weekend side project built by three friends who loved elegant interfaces, reliable software, and thoughtful customer experiences."
+  },
+  {
+    "chunk_id": "irrelevant_general_docs_002",
+    "doc_id": "irrelevant_general_docs",
+    "title": "Office Amenities",
+    "section": "Culture",
+    "domain": "marketing",
+    "version": "v1",
+    "last_updated": "2025-01-12",
+    "source_file": "irrelevant_general_docs.json",
+    "tags": [
+      "marketing",
+      "culture"
+    ],
+    "content": "The Bengaluru office includes quiet rooms, standing desks, a tea station, and monthly board game nights for employees."
+  },
+  {
+    "chunk_id": "irrelevant_general_docs_003",
+    "doc_id": "irrelevant_general_docs",
+    "title": "Brand Voice",
+    "section": "Style Guide",
+    "domain": "marketing",
+    "version": "v1",
+    "last_updated": "2025-01-12",
+    "source_file": "irrelevant_general_docs.json",
+    "tags": [
+      "marketing",
+      "style"
+    ],
+    "content": "Marketing copy should sound clear, modern, and practical while avoiding exaggerated claims and vague superlatives."
+  },
+  {
+    "chunk_id": "irrelevant_general_docs_004",
+    "doc_id": "irrelevant_general_docs",
+    "title": "Launch Recap",
+    "section": "Events",
+    "domain": "marketing",
+    "version": "v1",
+    "last_updated": "2025-01-12",
+    "source_file": "irrelevant_general_docs.json",
+    "tags": [
+      "marketing",
+      "events"
+    ],
+    "content": "At the annual customer summit, product leaders presented the roadmap, shared customer stories, and announced several upcoming integrations."
+  }
+]

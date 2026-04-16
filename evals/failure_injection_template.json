@@ -1,0 +1,46 @@
+{
+  "description": "Toggle these flags in your app to simulate common RAG observability failures.",
+  "toggles": {
+    "retrieval": {
+      "top_k": 5,
+      "use_reranker": true,
+      "apply_metadata_filter": false,
+      "force_wrong_domain_filter": false,
+      "query_rewrite_enabled": false,
+      "drop_top_result": false
+    },
+    "context": {
+      "max_context_chunks": 4,
+      "preserve_retrieval_order": true,
+      "deduplicate_chunks": true,
+      "force_truncate_after_n_chunks": null,
+      "shuffle_context_order": false
+    },
+    "prompt": {
+      "strict_grounding": true,
+      "allow_abstain": true,
+      "require_citations": false,
+      "omit_grounding_instruction": false
+    },
+    "generation": {
+      "temperature": 0.2,
+      "max_tokens": 350,
+      "simulate_timeout": false
+    },
+    "data": {
+      "include_conflicting_docs": true,
+      "include_noisy_docs": true,
+      "include_duplicate_docs": true,
+      "include_partial_docs": true
+    }
+  },
+  "example_failure_families": [
+    "Low Recall@K",
+    "Good retrieval but bad ranking",
+    "Context truncation",
+    "Duplicate context pollution",
+    "Faithfulness drop due to weak grounding prompt",
+    "Stale or conflicting policy retrieval",
+    "Latency spike due to excessive context"
+  ]
+}

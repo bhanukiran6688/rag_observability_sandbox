@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "account_management_001",
+    "doc_id": "account_management",
+    "title": "Account Management",
+    "section": "Password Reset",
+    "domain": "account",
+    "version": "v1",
+    "last_updated": "2025-11-05",
+    "source_file": "account_management.json",
+    "tags": [
+      "password",
+      "security"
+    ],
+    "content": "Users can reset their password using the email-based reset flow. Password reset links expire after 30 minutes and can be used only once."
+  },
+  {
+    "chunk_id": "account_management_002",
+    "doc_id": "account_management",
+    "title": "Account Management",
+    "section": "Account Deletion",
+    "domain": "account",
+    "version": "v1",
+    "last_updated": "2025-11-05",
+    "source_file": "account_management.json",
+    "tags": [
+      "deletion",
+      "workspace"
+    ],
+    "content": "Self-serve account deletion is available to personal and team workspaces. Enterprise workspaces require administrator approval before permanent deletion."
+  },
+  {
+    "chunk_id": "account_management_003",
+    "doc_id": "account_management",
+    "title": "Account Management",
+    "section": "Email Change",
+    "domain": "account",
+    "version": "v1",
+    "last_updated": "2025-11-05",
+    "source_file": "account_management.json",
+    "tags": [
+      "email",
+      "verification"
+    ],
+    "content": "Users may change their primary email after verifying both the old and new email addresses. Billing receipts continue to be sent to the billing contact configured in the billing portal."
+  },
+  {
+    "chunk_id": "account_management_004",
+    "doc_id": "account_management",
+    "title": "Account Management",
+    "section": "Session Security",
+    "domain": "account",
+    "version": "v1",
+    "last_updated": "2025-11-05",
+    "source_file": "account_management.json",
+    "tags": [
+      "session",
+      "security"
+    ],
+    "content": "Sessions automatically expire after 14 days of inactivity. Administrators can revoke active sessions from the security settings page."
+  }
+]

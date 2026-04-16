@@ -1,0 +1,32 @@
+[
+  {
+    "chunk_id": "refund_rules_old_001",
+    "doc_id": "refund_rules_old",
+    "title": "Refund Rules (Old)",
+    "section": "Eligibility",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2024-08-15",
+    "source_file": "refund_rules_old.json",
+    "tags": [
+      "refund",
+      "old_policy"
+    ],
+    "content": "Premium subscribers were previously eligible for a refund within 14 calendar days of purchase."
+  },
+  {
+    "chunk_id": "refund_rules_old_002",
+    "doc_id": "refund_rules_old",
+    "title": "Refund Rules (Old)",
+    "section": "Processing Timeline",
+    "domain": "billing",
+    "version": "v1",
+    "last_updated": "2024-08-15",
+    "source_file": "refund_rules_old.json",
+    "tags": [
+      "refund",
+      "old_policy"
+    ],
+    "content": "Refunds were typically processed within 7 to 14 business days."
+  }
+]

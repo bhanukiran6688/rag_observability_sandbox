@@ -1,0 +1,32 @@
+[
+  {
+    "chunk_id": "support_guidelines_old_001",
+    "doc_id": "support_guidelines_old",
+    "title": "Support Guidelines (Old)",
+    "section": "Response Times",
+    "domain": "support",
+    "version": "v2",
+    "last_updated": "2025-06-01",
+    "source_file": "support_guidelines_old.json",
+    "tags": [
+      "support",
+      "old_policy"
+    ],
+    "content": "Standard support tickets were answered within 48 business hours, and premium support had a target first response time of 8 business hours."
+  },
+  {
+    "chunk_id": "support_guidelines_old_002",
+    "doc_id": "support_guidelines_old",
+    "title": "Support Guidelines (Old)",
+    "section": "Channels",
+    "domain": "support",
+    "version": "v2",
+    "last_updated": "2025-06-01",
+    "source_file": "support_guidelines_old.json",
+    "tags": [
+      "support",
+      "old_policy"
+    ],
+    "content": "Support was available only through email and the help center. Live chat was not yet offered."
+  }
+]

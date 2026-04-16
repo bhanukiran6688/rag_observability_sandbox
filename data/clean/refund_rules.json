@@ -1,0 +1,65 @@
+[
+  {
+    "chunk_id": "refund_rules_001",
+    "doc_id": "refund_rules",
+    "title": "Refund Rules",
+    "section": "Eligibility",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules.json",
+    "tags": [
+      "refund",
+      "premium",
+      "eligibility"
+    ],
+    "content": "Premium monthly and premium annual subscribers are eligible for a full refund within 30 calendar days of the original purchase date, provided the request is submitted through the account billing page or official support channel."
+  },
+  {
+    "chunk_id": "refund_rules_002",
+    "doc_id": "refund_rules",
+    "title": "Refund Rules",
+    "section": "Exceptions",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules.json",
+    "tags": [
+      "refund",
+      "exceptions",
+      "enterprise"
+    ],
+    "content": "Enterprise annual contracts, custom negotiated plans, and add-on professional services are excluded from the standard self-serve refund policy unless a signed contract states otherwise."
+  },
+  {
+    "chunk_id": "refund_rules_003",
+    "doc_id": "refund_rules",
+    "title": "Refund Rules",
+    "section": "Processing Timeline",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules.json",
+    "tags": [
+      "refund",
+      "processing"
+    ],
+    "content": "Approved refunds are typically processed within 5 to 10 business days depending on the payment provider and issuing bank."
+  },
+  {
+    "chunk_id": "refund_rules_004",
+    "doc_id": "refund_rules",
+    "title": "Refund Rules",
+    "section": "Upgrade and Downgrade Cases",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules.json",
+    "tags": [
+      "refund",
+      "upgrade",
+      "downgrade"
+    ],
+    "content": "If a customer upgrades mid-cycle, the upgraded plan is charged immediately and the unused portion of the previous plan is applied as prorated credit rather than refunded in cash."
+  }
+]

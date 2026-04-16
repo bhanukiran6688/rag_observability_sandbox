@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "billing_policies_001",
+    "doc_id": "billing_policies",
+    "title": "Billing Policies",
+    "section": "Invoice Schedule",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-28",
+    "source_file": "billing_policies.json",
+    "tags": [
+      "billing",
+      "invoice"
+    ],
+    "content": "Monthly subscriptions are invoiced on the same calendar day each month based on the original activation date. Annual subscriptions are invoiced once per term."
+  },
+  {
+    "chunk_id": "billing_policies_002",
+    "doc_id": "billing_policies",
+    "title": "Billing Policies",
+    "section": "Payment Failure",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-28",
+    "source_file": "billing_policies.json",
+    "tags": [
+      "billing",
+      "payment failure"
+    ],
+    "content": "If a renewal payment fails, the system retries payment up to three times over a period of seven days before the subscription is suspended."
+  },
+  {
+    "chunk_id": "billing_policies_003",
+    "doc_id": "billing_policies",
+    "title": "Billing Policies",
+    "section": "Tax Handling",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-28",
+    "source_file": "billing_policies.json",
+    "tags": [
+      "billing",
+      "tax"
+    ],
+    "content": "Applicable taxes are calculated at checkout based on billing country and available tax identifiers. Tax exemptions must be validated before invoice generation."
+  },
+  {
+    "chunk_id": "billing_policies_004",
+    "doc_id": "billing_policies",
+    "title": "Billing Policies",
+    "section": "Seat Changes",
+    "domain": "billing",
+    "version": "v2",
+    "last_updated": "2026-01-28",
+    "source_file": "billing_policies.json",
+    "tags": [
+      "billing",
+      "seats"
+    ],
+    "content": "Seat increases take effect immediately and are prorated for the remainder of the billing cycle. Seat decreases apply at the next renewal unless otherwise specified."
+  }
+]

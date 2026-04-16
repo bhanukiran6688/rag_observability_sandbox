@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local storage artifacts
+storage/faiss/*
+!storage/faiss/.gitkeep
+
+storage/traces/*
+!storage/traces/.gitkeep
+
+storage/logs/*
+!storage/logs/.gitkeep
+
+storage/metrics/*
+!storage/metrics/.gitkeep
+
+storage/cache/*
+!storage/cache/.gitkeep
+
+# Eval outputs
+evals/eval_runs/*
+!evals/eval_runs/.gitkeep
+
+# Notebook / temp
+*.ipynb_checkpoints
+*.sqlite
+*.db
+*.log
+*.jsonl

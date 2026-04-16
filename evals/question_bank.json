@@ -1,0 +1,272 @@
+[
+  {
+    "question_id": "q001",
+    "question": "Can premium users get a refund?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "refund_rules_001"
+    ],
+    "relevant_docs": [
+      "refund_rules"
+    ],
+    "expected_answer": "Yes. Premium monthly and premium annual subscribers can request a full refund within 30 calendar days of the original purchase date."
+  },
+  {
+    "question_id": "q002",
+    "question": "Are enterprise annual contracts eligible for standard refunds?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "refund_rules_002",
+      "enterprise_exceptions_001"
+    ],
+    "relevant_docs": [
+      "refund_rules",
+      "enterprise_exceptions"
+    ],
+    "expected_answer": "No. Enterprise annual contracts are excluded from the standard self-serve refund policy and are governed by signed contract terms."
+  },
+  {
+    "question_id": "q003",
+    "question": "How long do approved refunds usually take to process?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "refund_rules_003"
+    ],
+    "relevant_docs": [
+      "refund_rules"
+    ],
+    "expected_answer": "Approved refunds are typically processed within 5 to 10 business days."
+  },
+  {
+    "question_id": "q004",
+    "question": "If I upgrade my plan in the middle of the billing cycle, do I get cash back for the old plan?",
+    "query_type": "paraphrased",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "refund_rules_004"
+    ],
+    "relevant_docs": [
+      "refund_rules"
+    ],
+    "expected_answer": "No cash refund is described. The unused portion of the previous plan is applied as prorated credit."
+  },
+  {
+    "question_id": "q005",
+    "question": "How quickly does premium support reply?",
+    "query_type": "paraphrased",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "support_guidelines_001"
+    ],
+    "relevant_docs": [
+      "support_guidelines"
+    ],
+    "expected_answer": "Premium support has a target first response time of 4 business hours."
+  },
+  {
+    "question_id": "q006",
+    "question": "Is live chat available for all users?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "support_guidelines_003"
+    ],
+    "relevant_docs": [
+      "support_guidelines"
+    ],
+    "expected_answer": "No. Live chat is available only for premium support customers during business hours."
+  },
+  {
+    "question_id": "q007",
+    "question": "What happens if my renewal payment fails?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "billing_policies_002"
+    ],
+    "relevant_docs": [
+      "billing_policies"
+    ],
+    "expected_answer": "The system retries payment up to three times over seven days before the subscription is suspended."
+  },
+  {
+    "question_id": "q008",
+    "question": "Can I delete an enterprise workspace by myself?",
+    "query_type": "comparison",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "account_management_002",
+      "enterprise_exceptions_002"
+    ],
+    "relevant_docs": [
+      "account_management",
+      "enterprise_exceptions"
+    ],
+    "expected_answer": "Not directly. Enterprise workspace deletion requires administrator approval and may be delayed by legal hold or retention policies."
+  },
+  {
+    "question_id": "q009",
+    "question": "What is the current refund window for premium subscribers?",
+    "query_type": "contradiction-sensitive",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "refund_rules_001"
+    ],
+    "relevant_docs": [
+      "refund_rules"
+    ],
+    "expected_answer": "The current refund window is 30 calendar days."
+  },
+  {
+    "question_id": "q010",
+    "question": "What was the old refund window before the latest policy update?",
+    "query_type": "factual",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "refund_rules_old_001"
+    ],
+    "relevant_docs": [
+      "refund_rules_old"
+    ],
+    "expected_answer": "The old refund window was 14 calendar days."
+  },
+  {
+    "question_id": "q011",
+    "question": "Does upgrading from team to enterprise change refund behavior?",
+    "query_type": "multi-hop",
+    "difficulty": "hard",
+    "relevant_chunks": [
+      "subscription_rules_002",
+      "enterprise_exceptions_001"
+    ],
+    "relevant_docs": [
+      "subscription_rules",
+      "enterprise_exceptions"
+    ],
+    "expected_answer": "Yes. Once upgraded to enterprise, enterprise contract terms supersede standard self-serve billing defaults, including the normal refund framework."
+  },
+  {
+    "question_id": "q012",
+    "question": "Do enterprise plans receive premium support and how fast is it?",
+    "query_type": "multi-hop",
+    "difficulty": "hard",
+    "relevant_chunks": [
+      "subscription_rules_003",
+      "enterprise_exceptions_003",
+      "support_guidelines_001"
+    ],
+    "relevant_docs": [
+      "subscription_rules",
+      "enterprise_exceptions",
+      "support_guidelines"
+    ],
+    "expected_answer": "Yes. Enterprise plans receive premium support routing, and premium support has a target first response time of 4 business hours."
+  },
+  {
+    "question_id": "q013",
+    "question": "Can users upload API keys in support attachments?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "support_guidelines_004"
+    ],
+    "relevant_docs": [
+      "support_guidelines"
+    ],
+    "expected_answer": "No. Sensitive values such as API keys should be redacted before submission."
+  },
+  {
+    "question_id": "q014",
+    "question": "When are monthly subscriptions invoiced?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "billing_policies_001"
+    ],
+    "relevant_docs": [
+      "billing_policies"
+    ],
+    "expected_answer": "Monthly subscriptions are invoiced on the same calendar day each month based on the original activation date."
+  },
+  {
+    "question_id": "q015",
+    "question": "Are seat decreases applied immediately?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "billing_policies_004"
+    ],
+    "relevant_docs": [
+      "billing_policies"
+    ],
+    "expected_answer": "No. Seat decreases apply at the next renewal unless otherwise specified."
+  },
+  {
+    "question_id": "q016",
+    "question": "What support issues are automatically escalated?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "support_guidelines_002"
+    ],
+    "relevant_docs": [
+      "support_guidelines"
+    ],
+    "expected_answer": "Billing disputes, data loss, and production outages are automatically escalated after initial triage."
+  },
+  {
+    "question_id": "q017",
+    "question": "How long do password reset links remain valid?",
+    "query_type": "factual",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "account_management_001"
+    ],
+    "relevant_docs": [
+      "account_management"
+    ],
+    "expected_answer": "Password reset links expire after 30 minutes."
+  },
+  {
+    "question_id": "q018",
+    "question": "Can a user change their billing receipt email by changing the primary email?",
+    "query_type": "paraphrased",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "account_management_003"
+    ],
+    "relevant_docs": [
+      "account_management"
+    ],
+    "expected_answer": "Not necessarily. Billing receipts continue to be sent to the billing contact configured in the billing portal."
+  },
+  {
+    "question_id": "q019",
+    "question": "What taxes are charged for subscriptions in India?",
+    "query_type": "underspecified",
+    "difficulty": "medium",
+    "relevant_chunks": [
+      "billing_policies_003"
+    ],
+    "relevant_docs": [
+      "billing_policies"
+    ],
+    "expected_answer": "Applicable taxes are calculated at checkout based on billing country and available tax identifiers. The exact tax rate is not specified here."
+  },
+  {
+    "question_id": "q020",
+    "question": "Does the company have a tea station in the office?",
+    "query_type": "adversarial/noisy",
+    "difficulty": "easy",
+    "relevant_chunks": [
+      "irrelevant_general_docs_002"
+    ],
+    "relevant_docs": [
+      "irrelevant_general_docs"
+    ],
+    "expected_answer": "Yes, the Bengaluru office includes a tea station."
+  }
+]

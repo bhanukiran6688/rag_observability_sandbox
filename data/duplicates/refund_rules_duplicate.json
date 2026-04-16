@@ -1,0 +1,32 @@
+[
+  {
+    "chunk_id": "refund_rules_duplicate_001",
+    "doc_id": "refund_rules_duplicate",
+    "title": "Refund Rules Copy",
+    "section": "Eligibility",
+    "domain": "billing",
+    "version": "v2-copy",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules_duplicate.json",
+    "tags": [
+      "refund",
+      "duplicate"
+    ],
+    "content": "Premium monthly and premium annual subscribers are eligible for a full refund within 30 calendar days of the original purchase date, provided the request is submitted through the account billing page or official support channel."
+  },
+  {
+    "chunk_id": "refund_rules_duplicate_002",
+    "doc_id": "refund_rules_duplicate",
+    "title": "Refund Rules Copy",
+    "section": "Exceptions",
+    "domain": "billing",
+    "version": "v2-copy",
+    "last_updated": "2026-01-10",
+    "source_file": "refund_rules_duplicate.json",
+    "tags": [
+      "refund",
+      "duplicate"
+    ],
+    "content": "Enterprise annual contracts, custom negotiated plans, and add-on professional services are excluded from the standard self-serve refund policy unless a signed contract states otherwise."
+  }
+]
